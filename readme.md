@@ -1,7 +1,9 @@
-Repo for kode i HON2200 Project 2 
-Lene, Oliver, Lars-Martin
+Repo for HON2200 Prosjekt 2
 
+Medlemmer: Lene Victoria Tødenes, Oliver Ruste Jahren, Lars-Martin Brubæk Gihle
 
+```
 data/  -   contains datasets
 notebooks/
     - main.ipynb    -    all code, and inline produced plots
+```
